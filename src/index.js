@@ -1,0 +1,14 @@
+// src/index.js
+import React from 'react';
+import ReactDOM from 'react-dom/client';
+import './styles/tailwind.css';
+import './styles/globals.css'; 
+import './styles/globals.css'; // Add this line
+import App from './App';
+
+const root = ReactDOM.createRoot(document.getElementById('root'));
+root.render(
+  <React.StrictMode>
+    <App />
+  </React.StrictMode>
+);
